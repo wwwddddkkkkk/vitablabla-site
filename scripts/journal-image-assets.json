@@ -137,7 +137,21 @@
       "height": 1024,
       "bytes": 222314,
       "visualInspection": "Passed: recognizable dry berries, visible porous fracture, believable ceramic and soft window light; caption identifies AI generation."
+    },
+    {
+      "slug": "freeze-dried-fruit-for-yogurt-parfaits",
+      "file": "assets/editorial/freeze-dried-strawberry-yogurt-parfait.webp",
+      "alt": "A glass of layered yogurt and granola topped with freeze-dried strawberry slices, with extra slices on a saucer.",
+      "prompt": "Photorealistic-natural landscape 3:2 editorial food photograph for a magazine guide to freeze-dried fruit in yogurt parfaits. A single straight-sided clear tumbler with visible alternating folds of thick ivory yogurt and a thin layer of toasted oat granola, freshly topped with a restrained sprinkling of recognizable dry freeze-dried strawberry slices. Strawberry slices are matte muted berry red, airy and porous, with tiny seeds and dry curled edges. A small neutral ceramic saucer nearby holds a few extra dry slices to add at serving. Side/front three-quarter close view so readers can see the layers and the dry fruit above the yogurt. Soft lateral morning window light, warm oat linen and lightly textured ivory counter, gentle shadows and natural glass reflections, contemporary understated magazine art direction. Unbranded imagined food illustration. No packaging, labels, letters, logos, watermark, hands, fresh glossy berries, syrup, condensation, or diagram.",
+      "tool": "built-in image_gen",
+      "original": "/Users/wdk/.codex/generated_images/01a2328f-8974-7da3-ab8b-d006762e28f6/exec-be025766-8ec6-42ed-8a65-5fd1fae9a37d.png",
+      "generatedAt": "2026-12-01",
+      "source": "Text-only unbranded editorial illustration with no photo references or test evidence.",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 174608,
+      "visualInspection": "Passed: porous dry berry slices, distinct yogurt and granola layers, believable glass and daylight, generic styling with no branding."
     }
   ],
-  "updatedAt": "2026-11-24"
+  "updatedAt": "2026-12-01"
 }

@@ -7077,7 +7077,13 @@
         "freeze-dried-fruit-yogurt-toppings",
         "freeze-dried-fruit-for-overnight-oats",
         "freeze-dried-fruit-bowl-topping-staple"
-      ]
+      ],
+      "image": {
+        "src": "/assets/editorial/freeze-dried-strawberry-yogurt-parfait.webp",
+        "alt": "A glass of layered yogurt and granola topped with freeze-dried strawberry slices, with extra slices on a saucer.",
+        "width": 1536,
+        "height": 1024
+      }
     },
     {
       "slug": "coffee-candy-for-job-interviews",
