@@ -5,6 +5,6 @@
     "test": "node --test scripts/test-worker.mjs"
   },
   "devDependencies": {
-    "wrangler": "4.159.0"
+    "wrangler": "4.171.0"
   }
 }
