@@ -7133,7 +7133,13 @@
         "freeze-dried-fruit-for-overnight-oats",
         "freeze-dried-fruit-yogurt-toppings",
         "freeze-dried-fruit-bowl-topping-staple"
-      ]
+      ],
+      "image": {
+        "src": "/assets/editorial/freeze-dried-strawberries-chia-pudding.webp",
+        "alt": "Freeze-dried strawberry slices on a bowl of chia pudding, with a spoon on pink linen.",
+        "width": 1536,
+        "height": 1024
+      }
     },
     {
       "slug": "coffee-candy-for-movie-theaters",

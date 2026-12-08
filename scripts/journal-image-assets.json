@@ -151,7 +151,21 @@
       "height": 1024,
       "bytes": 174608,
       "visualInspection": "Passed: porous dry berry slices, distinct yogurt and granola layers, believable glass and daylight, generic styling with no branding."
+    },
+    {
+      "slug": "freeze-dried-fruit-for-chia-pudding",
+      "file": "assets/editorial/freeze-dried-strawberries-chia-pudding.webp",
+      "alt": "Freeze-dried strawberry slices on a bowl of chia pudding, with a spoon on pink linen.",
+      "prompt": "Photorealistic editorial food photograph for a Vitablabla Journal article on freeze-dried fruit as a crunchy topping for chia pudding. Landscape 3:2 composition. A low handmade ivory ceramic bowl of vanilla chia pudding, with tiny distinct hydrated dark chia seeds and believable creamy texture, freshly topped with a small handful of thin, dry, matte, porous freeze-dried strawberry slices and a few strawberry crumbs. Topping is clearly dry and crisp-looking, no fresh fruit, sheen, syrup, or condensation. Center the bowl, slightly overhead three-quarter view, with a simple brushed steel teaspoon resting beside it on a muted warm pink linen with visible weave. Soft directional morning window light and realistic gentle shadows. Understated print-magazine breakfast still life, natural food styling, restrained color, close enough to read textures. No hands, packages, text, logos, watermarks, or other props.",
+      "tool": "built-in image_gen",
+      "original": "/Users/wdk/.codex/generated_images/01a2569a-2524-76a1-b015-ffe02a7cefed/exec-55a29ee9-a438-4f00-b385-3d63042ee997.png",
+      "generatedAt": "2026-12-08",
+      "source": "Text-only unbranded editorial illustration with no product photographs or test evidence.",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 312528,
+      "visualInspection": "Passed: porous matte strawberry slices, recognizable chia seeds and creamy texture, believable ceramic, linen, spoon and window light, with no branding."
     }
   ],
-  "updatedAt": "2026-12-01"
+  "updatedAt": "2026-12-08"
 }
