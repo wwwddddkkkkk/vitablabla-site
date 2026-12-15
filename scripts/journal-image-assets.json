@@ -165,7 +165,21 @@
       "height": 1024,
       "bytes": 312528,
       "visualInspection": "Passed: porous matte strawberry slices, recognizable chia seeds and creamy texture, believable ceramic, linen, spoon and window light, with no branding."
+    },
+    {
+      "slug": "freeze-dried-fruit-granola",
+      "file": "assets/editorial/freeze-dried-strawberries-granola.webp",
+      "alt": "Freeze-dried strawberry slices over toasted granola and yogurt in a ceramic bowl.",
+      "prompt": "Photorealistic editorial food photograph for Vitablabla Journal about adding freeze-dried fruit to granola at serving time. Landscape 3:2, a close overhead three-quarter view of a shallow off-white ceramic breakfast bowl filled with golden toasted vanilla oat granola clusters over a small visible edge of plain yogurt, topped with a light scatter of thin freeze-dried strawberry slices and a few dry strawberry crumbs. Keep the granola the dominant texture. The strawberry slices must be matte, airy, porous and slightly irregular, with dry cut faces, without glossy juice, syrup or fresh berries. A simple ordinary stainless-steel spoon rests beside the bowl on pale oatmeal linen. Soft side window light, realistic ceramic and visible oat flakes, warm neutral tones offset by strawberry pink, quiet print-magazine food styling. Center the readable bowl with some breathing room. No hands, packages, logos, text or watermarks.",
+      "tool": "built-in image_gen",
+      "original": "/Users/wdk/.codex/generated_images/01a27aa1-bd38-7492-a25a-b92ede4d0bf5/exec-e4a8611b-76c1-4d57-a482-bd19d8ebed13.png",
+      "generatedAt": "2026-12-15",
+      "source": "Text-only unbranded editorial illustration of the article’s existing strawberry and granola pairing, with no product photographs or test evidence.",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 318410,
+      "visualInspection": "Passed: dry porous strawberry slices, recognizable toasted oat clusters and yogurt, believable ceramic, linen and directional morning light, with no branding."
     }
   ],
-  "updatedAt": "2026-12-08"
+  "updatedAt": "2026-12-15"
 }

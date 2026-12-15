@@ -7714,7 +7714,13 @@
         "freeze-dried-fruit-oatmeal-toppings",
         "smoothie-bowl-toppings-freeze-dried-fruit",
         "how-to-store-freeze-dried-fruit-after-opening"
-      ]
+      ],
+      "image": {
+        "src": "/assets/editorial/freeze-dried-strawberries-granola.webp",
+        "alt": "Freeze-dried strawberry slices over toasted granola and yogurt in a ceramic bowl.",
+        "width": 1536,
+        "height": 1024
+      }
     },
     {
       "slug": "coffee-candy-for-conferences",
