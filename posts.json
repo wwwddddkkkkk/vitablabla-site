@@ -292,7 +292,7 @@
       "number": "221",
       "title": "Freeze-dried fruit for <em>diaper bag snacks</em>.",
       "cardTitle": "Freeze-dried fruit for diaper bag snacks.",
-      "excerpt": "Freeze-dried fruit for diaper bag snacks keeps outings lighter and tidier - real fruit crunch that packs early, serves fast, and stays easy between errands and playground stops.",
+      "excerpt": "A practical guide to packing freeze-dried fruit for parents on outings, keeping it dry and separate from age-appropriate children’s snacks.",
       "date": "2026-08-10",
       "readTime": "6 min",
       "color": "tb-peach",
@@ -316,20 +316,19 @@
       "primaryKeyword": "freeze-dried fruit for diaper bag snacks",
       "secondaryKeywords": [
         "diaper bag snack ideas",
-        "toddler outing snacks",
         "shelf-stable fruit snacks",
         "mess-free sweet snack",
         "travel-friendly fruit snacks"
       ],
-      "dateModified": "2026-08-10",
+      "dateModified": "2026-12-22",
       "faqs": [
         {
           "q": "Is freeze-dried fruit a good diaper bag snack?",
-          "a": "Yes. Freeze-dried fruit is a good diaper bag snack because it is shelf-stable, light, and easy to serve without prep, refrigeration, or sticky cleanup."
+          "a": "It can be a convenient snack for the adult carrying the bag. The CDC lists uncooked dried fruit among potential choking hazards for young children; pack age-appropriate food for them."
         },
         {
           "q": "What freeze-dried fruit works best for diaper bag snacks?",
-          "a": "Strawberry and mango are the easiest choices because they taste bright right away and portion neatly from a resealable pouch. Apple and banana can work well too if you want a softer, less tart flavor."
+          "a": "For adults, strawberry or mango offers a bright fruit flavor, while apple and banana offer a milder taste."
         },
         {
           "q": "How do you keep freeze-dried fruit crisp in a diaper bag?",
@@ -337,9 +336,15 @@
         },
         {
           "q": "What can you pair with freeze-dried fruit in a diaper bag?",
-          "a": "Plain crackers, dry cereal, and a small handful of nuts for the grown-up side all pair well with freeze-dried fruit. They keep the snack simple, tidy, and easy to eat on the go."
+          "a": "For the adult snack, try plain crackers, dry cereal or nuts, packed separately from your child’s food."
         }
-      ]
+      ],
+      "image": {
+        "src": "/assets/editorial/diaper-bag-parent-fruit-snack.webp",
+        "alt": "Freeze-dried strawberry slices and mango pieces beside a canvas diaper bag and water bottle on a park bench.",
+        "width": 1536,
+        "height": 1024
+      }
     },
     {
       "slug": "freeze-dried-fruit-for-airplane-snacks",

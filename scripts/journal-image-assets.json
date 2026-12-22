@@ -179,7 +179,21 @@
       "height": 1024,
       "bytes": 318410,
       "visualInspection": "Passed: dry porous strawberry slices, recognizable toasted oat clusters and yogurt, believable ceramic, linen and directional morning light, with no branding."
+    },
+    {
+      "slug": "freeze-dried-fruit-for-diaper-bag-snacks",
+      "file": "assets/editorial/diaper-bag-parent-fruit-snack.webp",
+      "alt": "Freeze-dried strawberry slices and mango pieces beside a canvas diaper bag and water bottle on a park bench.",
+      "prompt": "Photorealistic editorial still life for a sophisticated snack journal, landscape 3:2 composition. Open neutral oatmeal canvas diaper bag on a sunlit park picnic bench, with a closed plain unbranded small resealable paper snack pouch and a shallow dish containing porous crisp freeze-dried strawberry slices and pale mango chunks as a parent’s snack, folded muslin cloth, closed water bottle, soft pale warm peach and cream tones, natural dappled morning light, plausible food shapes and real freeze-dried texture. No children, no people, no feeding scene, no branded packaging, no lettering, no logos, no graphics. Beautiful editorial food photography.",
+      "tool": "built-in image_gen",
+      "original": "/Users/wdk/.codex/generated_images/01a29eb6-d63a-7803-9f9c-168b60943b98/exec-36b905ff-aa90-42b1-ba33-09ac838fae21.png",
+      "generatedAt": "2026-12-22",
+      "source": "Text-only generic editorial still life of adult snack; no branded reference or firsthand test.",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 292230,
+      "visualInspection": "Passed: dry matte porous strawberries and mango, realistic canvas bag and bottle, natural dappled light, no children or branding."
     }
   ],
-  "updatedAt": "2026-12-15"
+  "updatedAt": "2026-12-22"
 }
