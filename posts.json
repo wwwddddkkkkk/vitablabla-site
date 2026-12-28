@@ -3987,7 +3987,7 @@
       "number": "151",
       "title": "The snack table is the <em>centerpiece</em> now.",
       "cardTitle": "The snack table is the centerpiece now.",
-      "excerpt": "The grazing table has replaced the hero dish as the social heart of a party — a styled snack spread that solves hosting's timing problem and rewards food that holds its color.",
+      "excerpt": "Set up a grazing table for guests arriving at different times, with crisp fruit, small plates and a fresh bowl of chilled dip ready in the fridge.",
       "date": "2026-07-04",
       "readTime": "5 min",
       "color": "tb-sun",
@@ -4006,29 +4006,34 @@
         "little-treat-culture-is-self-care",
         "snack-boards-freeze-dried-fruit"
       ],
-      "primaryKeyword": "grazing table snack trend",
+      "primaryKeyword": "grazing table ideas",
       "secondaryKeywords": [
-        "grazing table",
         "snack table centerpiece",
-        "snack board trend",
-        "entertaining trends 2025",
-        "why grazing tables are popular"
+        "party snack table",
+        "grazing table setup",
+        "chilled dip for a party"
       ],
-      "dateModified": "2026-07-04",
+      "dateModified": "2026-12-28",
       "faqs": [
         {
-          "q": "Why has the grazing table replaced the main dish at parties?",
-          "a": "A grazing table solves the timing problem of hosting — guests eat whenever they arrive or lull instead of all at one served moment — and it does more visual work than a single dish. Food-trend trackers now list grazing tables and boards among the defining entertaining formats of 2025 for exactly these reasons."
+          "q": "Where should the plates go on a grazing table?",
+          "a": "Put a stack at each end if guests can approach from both sides. Leave a little space beside each stack for someone to set a plate down while serving."
         },
         {
-          "q": "What makes a good snack for a grazing table?",
-          "a": "The best grazing-table foods hold their color and texture spread out and unrefrigerated for hours, travel without a cooler, and stay small enough to take on a pass by the table. Anything that sweats, melts, or browns quickly tends to fail the format, which is why dry, crisp, saturated items increasingly anchor the spread."
+          "q": "How long can a chilled dip sit out?",
+          "a": "Keep it at 40°F or colder. Discard dip left at room temperature for more than two hours, or more than one hour when the air temperature is above 90°F."
         },
         {
-          "q": "Is grazing at a party healthier than a full plate?",
-          "a": "It is more about behavior than nutrition. Grazing turns eating into a series of small, optional choices rather than one committed plate, which suits the way many adults prefer to snack lightly and often. Whether it is healthier depends entirely on what is on the table — the format just changes the portioning and the pace."
+          "q": "How do I keep crackers crisp beside a dip?",
+          "a": "Keep the crackers on a separate plate and give the dip its own spoon. Guests can add a little to each cracker just before eating."
         }
-      ]
+      ],
+      "image": {
+        "src": "/assets/editorial/grazing-table-fruit-crackers.webp",
+        "alt": "Bowls of freeze-dried strawberries and mango, seeded crackers, olives and small plates on a sunlit wooden table.",
+        "width": 1536,
+        "height": 1024
+      }
     },
     {
       "slug": "the-comfort-flavor-comeback",

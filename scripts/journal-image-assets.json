@@ -193,7 +193,21 @@
       "height": 1024,
       "bytes": 292230,
       "visualInspection": "Passed: dry matte porous strawberries and mango, realistic canvas bag and bottle, natural dappled light, no children or branding."
+    },
+    {
+      "slug": "the-snack-table-is-the-centerpiece",
+      "file": "assets/editorial/grazing-table-fruit-crackers.webp",
+      "alt": "Bowls of freeze-dried strawberries and mango, seeded crackers, olives and small plates on a sunlit wooden table.",
+      "prompt": "Photorealistic editorial food photograph for a thoughtful snack journal, landscape 3:2. A welcoming grazing table just before friends arrive, seen from a slightly elevated three-quarter angle. On a warm oak table, two small handmade cream ceramic bowls of airy, matte, porous freeze-dried strawberry slices and golden mango chunks, a shallow oval plate of crisp seeded crackers, a small bowl of green olives, and a short stack of small white side plates at the near end. A folded pale yellow gingham napkin, soft warm afternoon window light, natural shadows, delicate crumbs, tactile detail and generous space between dishes. Casual, vibrant and believable. No people, no packaging, no logos, no text, no graphics.",
+      "tool": "built-in image_gen",
+      "original": "/Users/wdk/.codex/generated_images/01a2bd9b-b04b-7173-b9fa-200bc547fbf8/exec-dfd1210f-a34d-4f9b-976b-88e18b3d4fe6.png",
+      "generatedAt": "2026-12-28",
+      "source": "Text-only generic editorial still life, no brand reference or product test.",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 256816,
+      "visualInspection": "Porous strawberry slices, matte mango, seeded crackers, olives and ceramic bowls in natural side light. No branding or text."
     }
   ],
-  "updatedAt": "2026-12-22"
+  "updatedAt": "2026-12-28"
 }
