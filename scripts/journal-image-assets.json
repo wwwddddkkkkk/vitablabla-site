@@ -207,7 +207,21 @@
       "height": 1024,
       "bytes": 256816,
       "visualInspection": "Porous strawberry slices, matte mango, seeded crackers, olives and ceramic bowls in natural side light. No branding or text."
+    },
+    {
+      "slug": "coffee-candy-for-moving-day",
+      "file": "assets/editorial/moving-day-coffee-candy.webp",
+      "alt": "An open tin of round brown coffee candies beside a glass of water and a moving box on a sunlit windowsill.",
+      "prompt": "Create a photorealistic editorial still life for a snack magazine, landscape 3:2, a quiet coffee candy break in a just-moved-into apartment. Center foreground, sharp focus: a small open plain brushed brass-colored round tin holding a handful of espresso-brown, matte, very slightly powdery pressed coffee sweets. Use the supplied real product photograph solely for the shape, scale and texture of the food: small thick round tablets with rounded bevels and subtle uneven brown surfaces, NOT coffee beans or chocolate truffles. Make this a generic imagined scene, with no branding or packaging art. On a honey oak windowsill, the simple unmarked lid sits casually next to the tin and a half-full clear tumbler of water stands a little behind it. One softly out-of-focus kraft moving box with a folded flap in the background, a single hint of a pale blue wall. The open tin is the hero, large enough to see the individual candies clearly on a mobile screen. Close, slightly elevated three-quarter angle, natural warm side light from a window, believable contact shadows and reflections, a few soft sun patches, rich yet restrained natural colors. Carefully composed candid food photography, no text, lettering, people, hands, coffee beans, cups of coffee, stickers, ice, promotional badges, labels, symbols, or watermark. No artificial CGI look. Fill the frame without leaving blank space for text.",
+      "tool": "built-in image_gen",
+      "original": "/Users/wdk/.codex/generated_images/01a2c2bd-4997-7043-8cf3-bd17ccfea56c/exec-85bb2208-4f84-4ffe-9592-6b969340fa38.png",
+      "generatedAt": "2026-12-29",
+      "source": "Generic AI editorial still life. Shape and surface reference only: assets/brands/frozili-tin.webp, official image recorded in scripts/homepage-assets.json. No brand packaging or product test.",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 235472,
+      "visualInspection": "Round brown matte coffee drops, plain unmarked tin, glass and moving box in natural side light. Checked at full size and on a narrow mobile screen."
     }
   ],
-  "updatedAt": "2026-12-28"
+  "updatedAt": "2026-12-29"
 }

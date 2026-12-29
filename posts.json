@@ -4582,7 +4582,7 @@
       "number": "137",
       "title": "Coffee candy for <em>moving day</em>.",
       "cardTitle": "Coffee candy for moving day.",
-      "excerpt": "Why coffee candy fits moving day: when the kettle's packed and your hands are full of boxes, a slow-melting coffee candy gives the cue of a coffee break with no kitchen needed.",
+      "excerpt": "Pack coffee candy for moving day with your keys and water so you can sit down for a taste of coffee while the kettle is still packed away.",
       "date": "2026-06-30",
       "readTime": "4 min",
       "color": "tb-coffee",
@@ -4604,27 +4604,32 @@
       ],
       "primaryKeyword": "coffee candy for moving day",
       "secondaryKeywords": [
-        "moving day pick me up",
-        "coffee without a kitchen",
+        "coffee break while moving",
         "snacks for moving house",
-        "pocket coffee candy",
-        "coffee candy when kettle is packed"
+        "coffee without a kitchen",
+        "coffee candy caffeine"
       ],
-      "dateModified": "2026-06-30",
+      "dateModified": "2026-12-29",
       "faqs": [
         {
-          "q": "Is coffee candy good for moving day?",
-          "a": "Yes. When your kitchen is packed and there's no time for a café run, a slow-melting coffee candy is no-kitchen, one-handed, pocket-sized, and heat-steady, so it gives you the cue of a coffee break without a kettle or a free hand. It's an easy lift for a long day of hauling boxes."
+          "q": "When should I have coffee candy on moving day?",
+          "a": "Wait until you’ve put the box down and have time to sit. Give yourself time to finish the piece before you pick up the next load."
         },
         {
-          "q": "Why not just buy a coffee while moving?",
-          "a": "You can, but a café run costs time and a free hand you rarely have on moving day, and a takeaway cup needs setting down on a surface that's currently packed away. A wrapped candy lives in your pocket, survives a warm day, and reappears with one hand between trips."
+          "q": "Can I leave the tin in the moving van?",
+          "a": "Keep it in your day bag, away from direct sun, and follow the storage instructions on the tin."
         },
         {
-          "q": "How long does one piece of coffee candy last?",
-          "a": "Because it's made to melt slowly rather than be chewed, a single Frozili icy coffee candy lasts roughly the time it takes to carry a few boxes down — long enough to feel like a real pause without stopping the move."
+          "q": "Does Frozili coffee candy contain caffeine?",
+          "a": "Yes. Frozili lists less than 3 mg of naturally occurring caffeine per drop, with no added caffeine."
         }
-      ]
+      ],
+      "image": {
+        "src": "/assets/editorial/moving-day-coffee-candy.webp",
+        "alt": "An open tin of round brown coffee candies beside a glass of water and a moving box on a sunlit windowsill.",
+        "width": 1536,
+        "height": 1024
+      }
     },
     {
       "slug": "the-overlooked-sense-in-snacking",
