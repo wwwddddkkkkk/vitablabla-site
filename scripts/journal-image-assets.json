@@ -221,7 +221,21 @@
       "height": 1024,
       "bytes": 235472,
       "visualInspection": "Round brown matte coffee drops, plain unmarked tin, glass and moving box in natural side light. Checked at full size and on a narrow mobile screen."
+    },
+    {
+      "slug": "freeze-dried-fruit-for-after-school-snacks",
+      "file": "assets/editorial/after-school-strawberries-yogurt.webp",
+      "alt": "Freeze-dried strawberries in a yellow bowl beside plain yogurt and an open notebook.",
+      "prompt": "Photorealistic landscape 3:2 editorial food photograph for a magazine about after-school snacks. Show how to keep freeze-dried strawberries crisp by serving them alongside yogurt. Use the supplied real strawberry only as a reference for the fruit's shape and texture. In sharp focus at the front center, a low, small, pale butter-yellow glazed ceramic bowl holding a generous handful of distinct, whole, hulled freeze-dried strawberries like the reference. Natural variation in size, authentic dry porous surface, light matte red, visible seeds, irregular edges and a few pale exposed interiors. No fresh fruit, no glossy juice, no shriveled dark dried fruit, no piles of crumbs, no leaves. Behind it, a separate small white bowl of plain creamy yogurt with a simple stainless teaspoon. Both bowls on a warm light oak kitchen table. A single out-of-focus, partially open school exercise book in the far background with no legible print. Close framing at a slightly elevated three-quarter angle, soft late afternoon side sunlight showing the fruit's texture, natural contact shadows, subtle depth of field and vivid appetizing color. The strawberries dominate the frame and remain easily recognizable at thumbnail size. Quiet candid home atmosphere, not a studio product shot. No people, hands, packaging, logo, text, overlay, watermark or large empty space.",
+      "tool": "built-in image_gen",
+      "original": "/Users/wdk/.codex/generated_images/01a2cd0d-3d9c-7cf1-98ba-a8d1c32e25a3/exec-4ff0e94d-fe12-43fe-a2b9-49bb88b98e02.png",
+      "generatedAt": "2026-12-31",
+      "source": "Generic AI editorial scene. Fruit shape and surface reference only: assets/brands/fruit-specimen.webp, OhCrisp product image recorded in scripts/homepage-assets.json. No packaging, test or documentary claim.",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 231794,
+      "visualInspection": "Whole dry strawberries with visible seeds, porous cut faces and natural red color in a yellow bowl, separate yogurt and an open notebook. Reviewed at full size and 320 px."
     }
   ],
-  "updatedAt": "2026-12-29"
+  "updatedAt": "2026-12-31"
 }

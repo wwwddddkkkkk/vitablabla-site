@@ -567,7 +567,7 @@
       "number": "216",
       "title": "Freeze-dried fruit for <em>after-school snacks</em>.",
       "cardTitle": "Freeze-dried fruit for after-school snacks.",
-      "excerpt": "Freeze-dried fruit for after-school snacks is quick, bright, and tidy - a real-fruit crunch that buys calm without washing, cutting, or sticky cleanup.",
+      "excerpt": "Serve freeze-dried fruit for after-school snacks with yogurt on the side, then add a few berries to each spoonful to keep the rest crisp.",
       "date": "2026-08-05",
       "readTime": "5 min",
       "color": "tb-sun",
@@ -594,27 +594,33 @@
         "freeze dried fruit snacks",
         "kids snack ideas",
         "shelf-stable fruit snacks",
-        "healthy sweet snack"
+        "freeze-dried strawberries with yogurt"
       ],
-      "dateModified": "2026-08-05",
+      "dateModified": "2026-12-31",
       "faqs": [
         {
           "q": "Is freeze-dried fruit good for after-school snacks?",
-          "a": "Yes. Freeze-dried fruit is good for after-school snacks because it is sweet, shelf-stable, and quick to serve, with no peeling, washing, or refrigeration needed in the moment."
+          "a": "For school-age children who can chew it comfortably, freeze-dried fruit is a quick snack to serve at the table with yogurt or cheese."
         },
         {
           "q": "What can you pair with freeze-dried fruit after school?",
-          "a": "Yogurt, peanut butter, popcorn, crackers, cheese, and simple nuts all pair well with freeze-dried fruit. The fruit adds the bright crunch, while the other item brings creaminess, salt, or staying power."
+          "a": "Try plain yogurt for a creamy dip or crackers and cheese for a savory pairing."
         },
         {
           "q": "Does freeze-dried fruit make a mess for kids?",
-          "a": "Usually less than fresh fruit or sticky snack bars do. Bigger pieces are easiest, and serving a small bowl instead of the whole pouch keeps crumbs and fruit dust more contained."
+          "a": "Freeze-dried fruit can leave fine crumbs, so use a small bowl and tip the crumbs over yogurt."
         },
         {
           "q": "How do you keep freeze-dried fruit crisp after opening?",
-          "a": "Close the resealable pouch tightly right after serving, or move the fruit to an airtight container. Humid kitchen air softens freeze-dried fruit much faster than time does."
+          "a": "Close the resealable pouch tightly right after serving, or move the fruit to an airtight container. Keep the bag away from steam while you serve."
         }
-      ]
+      ],
+      "image": {
+        "src": "/assets/editorial/after-school-strawberries-yogurt.webp",
+        "alt": "Freeze-dried strawberries in a yellow bowl beside plain yogurt and an open notebook.",
+        "width": 1536,
+        "height": 1024
+      }
     },
     {
       "slug": "freeze-dried-fruit-for-office-snack-drawer",
